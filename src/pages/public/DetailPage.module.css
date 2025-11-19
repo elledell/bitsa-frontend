@@ -1,0 +1,101 @@
+.detailPage {
+  width: 100%;
+}
+
+.detailHeaderImage {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  background: #f0f0f0;
+}
+
+.detailContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: -80px auto 2rem; /* Pulls content up over image */
+  padding: 0 2rem;
+}
+
+/* On larger screens, use a 2-column layout */
+@media (min-width: 992px) {
+  .detailContainer {
+    grid-template-columns: 2.5fr 1fr;
+  }
+}
+
+.detailMain {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  padding: 2.5rem;
+  z-index: 10;
+}
+
+.detailTitle {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin: 0 0 1.5rem 0;
+}
+
+.detailContent {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #333;
+}
+/* Style content that comes from the backend */
+.detailContent p { margin-bottom: 1.5rem; }
+.detailContent h2 { margin-top: 2rem; }
+
+.detailSidebar {
+  z-index: 10;
+}
+
+.sidebarBox {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.sidebarBox h3 {
+  margin-top: 0;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+
+.sidebarBox ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebarBox ul li {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+.sidebarBox ul li strong {
+  color: #1a1a1a;
+}
+
+.registerButton {
+  background: #2563EB;
+  color: white;
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+.registerButton:hover {
+  background: #1D4ED8;
+}
+.registerButton:disabled {
+  background: #9CA3AF;
+  cursor: not-allowed;
+}

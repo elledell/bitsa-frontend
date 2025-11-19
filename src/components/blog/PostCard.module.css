@@ -1,0 +1,97 @@
+.postCard {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.postCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.08);
+}
+
+.cardImageLink {
+  display: block;
+}
+
+.cardImage {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.cardContent {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.cardCategory {
+  background: #e0e7ff;
+  color: #3730a3;
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.cardDate {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.cardTitle {
+  font-size: 1.3rem;
+  margin: 0 0 0.75rem 0;
+  font-weight: 700;
+}
+
+.cardTitle a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.cardTitle a:hover {
+  color: #2563EB;
+}
+
+.cardExcerpt {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.6;
+  margin: 0 0 1.5rem 0;
+  flex-grow: 1; /* Pushes footer to the bottom */
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardAuthor {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.cardReadMore {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2563EB;
+  text-decoration: none;
+}

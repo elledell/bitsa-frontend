@@ -1,0 +1,44 @@
+.galleryGrid {
+  display: grid;
+  /* Creates a responsive grid that fits as many 300px columns as possible */
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.galleryItem {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galleryItem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
+}
+
+.galleryItem img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover; /* Ensures images cover the area nicely */
+  display: block;
+}
+
+.imageInfo {
+  padding: 1rem;
+  background: white;
+}
+
+.imageInfo h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.1rem;
+}
+
+.imageInfo p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+  text-transform: capitalize;
+}

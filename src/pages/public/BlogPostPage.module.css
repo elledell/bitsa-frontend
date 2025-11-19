@@ -1,0 +1,109 @@
+.pageContainer {
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+}
+
+/* --- The Layout --- */
+.contentGrid {
+  display: block; 
+  overflow: hidden; /* Clears floats */
+}
+
+/* Image Column */
+.imageWrapper {
+  float: left; 
+  width: 45%; 
+  margin-right: 3rem; 
+  margin-bottom: 1.5rem; 
+  
+  /* Styling */
+  position: relative;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.featuredImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Text Content */
+.textWrapper {
+  display: block;
+}
+
+.category {
+  color: #2563EB;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  line-height: 1.2;
+  margin: 0 0 1.5rem 0;
+}
+
+.metaInfo {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1rem;
+}
+
+.bodyContent {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  /* Justify looks good on desktop, but sometimes weird on mobile. 
+     We'll reset it in the media query below. */
+  text-align: justify; 
+}
+
+.bodyContent p {
+  margin-bottom: 1.5rem;
+}
+
+/* --- Comment Section --- */
+.commentSection {
+  clear: both;
+  max-width: 800px;
+  margin: 4rem auto 0;
+  padding-top: 3rem;
+  border-top: 1px solid #eee;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+/* This block runs only on screens smaller than 992px (Tablets & Phones) */
+@media (max-width: 992px) {
+  
+  .imageWrapper {
+    float: none; /* Stop floating */
+    width: 100%; /* Make image full width */
+    margin-right: 0;
+    margin-bottom: 2rem; /* Add space below image */
+  }
+  
+  .title {
+    font-size: 2rem; /* Make title slightly smaller */
+  }
+  
+  .bodyContent {
+    text-align: left; /* Easier to read on small screens than justify */
+  }
+  
+  .pageContainer {
+    margin: 2rem auto; /* Reduce top margin on mobile */
+    padding: 0 1.5rem; /* Slightly less padding on sides */
+  }
+}

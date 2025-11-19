@@ -1,0 +1,173 @@
+.footer {
+  background-color: #0B1120; /* Deep dark blue/black */
+  color: #94A3B8; /* Slate gray text */
+  padding: 4rem 0 2rem;
+  font-size: 0.95rem;
+  margin-top: auto; /* Pushes footer to bottom if page is short */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* --- Top Section (Columns) --- */
+.topSection {
+  display: grid;
+  /* Responsive grid: Auto-fit columns, min width 200px */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.column h3 {
+  color: #F8FAFC; /* Almost white */
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.logoText {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #2563EB; /* BITSA Blue */
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.tagline {
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.linkList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.linkList li {
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+}
+
+.linkList a {
+  color: #94A3B8;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.linkList a:hover {
+  color: #FFFFFF;
+}
+
+.icon {
+  margin-right: 0.75rem;
+  font-size: 1.1rem;
+}
+
+/* --- Divider --- */
+.divider {
+  border: none;
+  border-top: 1px solid #1E293B; /* Dark gray line */
+  margin: 3rem 0;
+}
+
+/* --- Newsletter Section --- */
+.newsletter {
+  margin-bottom: 3rem;
+}
+
+.newsletter h3 {
+  color: #F8FAFC;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.newsletter p {
+  margin-bottom: 1.5rem;
+}
+
+.subscribeForm {
+  display: flex;
+  gap: 1rem;
+  max-width: 500px;
+}
+
+.subscribeForm input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background-color: #1E293B;
+  color: white;
+  outline: none;
+}
+
+.subscribeForm input:focus {
+  border-color: #2563EB;
+}
+
+.subscribeForm button {
+  background-color: #22C55E; /* Green button like image */
+  color: white;
+  border: none;
+  padding: 0 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.subscribeForm button:hover {
+  background-color: #16A34A;
+}
+
+/* --- Bottom Row (Copyright + Socials) --- */
+.footerBottomRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  border-top: 1px solid #1E293B;
+  padding-top: 2rem;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.socialLinks a {
+  font-weight: 800;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: transform 0.2s;
+}
+
+.socialLinks a:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.2);
+}
+
+/* --- Mobile Tweaks --- */
+@media (max-width: 768px) {
+  .footerBottomRow {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .subscribeForm {
+    flex-direction: column;
+  }
+  
+  .subscribeForm button {
+    width: 100%;
+    padding: 0.75rem;
+  }
+}

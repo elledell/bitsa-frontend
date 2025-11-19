@@ -1,0 +1,37 @@
+/*
+ * Creates the circular loader
+ */
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 5px solid #FFF; /* Light grey border */
+  border-bottom-color: #3B82F6; /* Blue color to match your theme */
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+/*
+ * Defines the spinning animation
+ */
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/*
+ * Optional: A wrapper to center the spinner on the page
+ * You can use this for a full-page loading screen
+ */
+.spinnerWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh; /* Full viewport height */
+}

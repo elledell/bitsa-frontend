@@ -1,0 +1,78 @@
+.sidebar {
+  width: 260px;
+  background: #111827; /* Dark Navy/Black */
+  color: #9CA3AF; /* Light Gray text */
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-right: 1px solid #374151;
+}
+
+.sidebarHeader {
+  padding: 1.5rem;
+  border-bottom: 1px solid #374151;
+}
+
+.sidebarHeader h3 {
+  color: #F3F4F6; /* White */
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.sidebarNav {
+  flex-grow: 1;
+  padding: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.navLink {
+  color: #D1D5DB;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  display: block;
+  transition: all 0.2s ease;
+  border-left: 4px solid transparent;
+}
+
+.navLink:hover {
+  background: #1F2937;
+  color: #FFFFFF;
+}
+
+/* Active State (The blue highlight) */
+.active {
+  background: #1F2937; /* Slightly lighter dark */
+  color: #3B82F6; /* Bright Blue text */
+  border-left: 4px solid #3B82F6; /* Blue accent bar on left */
+  font-weight: 600;
+}
+
+.sidebarFooter {
+  padding: 1.5rem;
+  border-top: 1px solid #374151;
+  background: #111827;
+}
+
+.logoutButton {
+  background: #DC2626; /* Red */
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+.logoutButton:hover {
+  background: #B91C1C;
+}

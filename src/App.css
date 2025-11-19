@@ -1,0 +1,31 @@
+/* * This file is for top-level application layout.
+ * Most styles are in component-specific .module.css files.
+ */
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* * This class will be applied to the main content area
+ * inside the AdminLayout component to make sure it 
+ * doesn't get hidden behind the fixed sidebar.
+ */
+.admin-content-area {
+  flex-grow: 1;
+  /* * The AdminSidebar is 260px wide.
+   * This margin pushes all content to the right of it.
+   */
+  margin-left: 260px;
+  padding: 2rem;
+  background-color: var(--color-background-light);
+  min-height: 100vh;
+}
+
+/* * This class will be applied to the main content area
+ * for the public-facing MainLayout.
+ */
+.main-content-area {
+  flex-grow: 1; /* Pushes the footer to the bottom */
+}

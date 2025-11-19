@@ -1,0 +1,35 @@
+.commentList {
+  margin-top: 2rem;
+}
+
+.comment {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.commentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.commentAuthor {
+  font-weight: 700;
+  color: #333;
+}
+
+.commentDate {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.commentText {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.6;
+  margin: 0;
+}
